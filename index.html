@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>शुभ विवाह - आयुष्मान शंकर झा संग आयुष्मती नंदिनी झा</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts for Ornate Devanagari Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700;800&family=Rozha+One&family=Tiro+Devanagari+Hindi:ital@0;1&family=Yatra+One&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            velvet: {
+              deep: '#2b0101',
+              base: '#4A0404',
+              rich: '#660708',
+            },
+            gold: {
+              bright: '#f6e27a',
+              antique: '#D4AF37',
+              dark: '#9b7411',
+            },
+            ivory: {
+              light: '#fdf6e3',
+              mid: '#faf0d2',
+              dark: '#f5e6c4',
+            },
+          },
+          fontFamily: {
+            display: ['"Rozha One"', '"Yatra One"', '"Noto Serif Devanagari"', 'serif'],
+            ornate: ['"Yatra One"', '"Rozha One"', '"Noto Serif Devanagari"', 'serif'],
+            shloka: ['"Tiro Devanagari Hindi"', '"Noto Serif Devanagari"', 'serif'],
+            body: ['"Noto Serif Devanagari"', '"Tiro Devanagari Hindi"', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #2b0101;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #2b0101;
+      background-image:
+        /* Soft golden radial spotlight glow behind the invitation card */
+        radial-gradient(ellipse at 50% 20%, rgba(246, 226, 122, 0.22) 0%, rgba(212, 175, 55, 0.08) 38%, transparent 68%),
+        radial-gradient(ellipse at 50% 80%, rgba(212, 175, 55, 0.12) 0%, transparent 55%),
+        /* Deep burgundy side glows */
+        radial-gradient(circle at 12% 35%, rgba(102, 7, 8, 0.85) 0%, transparent 52%),
+        radial-gradient(circle at 88% 65%, rgba(102, 7, 8, 0.85) 0%, transparent 52%),
+        /* Base Royal Maroon & Burgundy velvet gradient */
+        linear-gradient(180deg, #2b0101 0%, #4A0404 35%, #660708 65%, #2b0101 100%);
+      background-attachment: fixed;
+      color: #fdf6e3;
+      font-family: 'Noto Serif Devanagari', 'Tiro Devanagari Hindi', serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Warm dark-crimson vignette border around the viewport */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 1;
+      box-shadow: inset 0 0 120px rgba(20, 0, 0, 0.88), inset 0 0 40px rgba(43, 1, 1, 0.95);
+    }
+
+    /* Subtle Repeating Antique-Gold Mandala / Damask SVG Watermark Pattern */
+    .velvet-pattern {
+      background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='0.75' opacity='0.14'%3E%3Ccircle cx='60' cy='60' r='44'/%3E%3Ccircle cx='60' cy='60' r='30' stroke-dasharray='3 4'/%3E%3Ccircle cx='60' cy='60' r='14'/%3E%3Cpath d='M60 16 L67 43 L94 36 L77 60 L94 84 L67 77 L60 104 L53 77 L26 84 L43 60 L26 36 L53 43 Z'/%3E%3Ccircle cx='60' cy='60' r='4' fill='%23f6e27a' opacity='0.4'/%3E%3Cpath d='M0 0 Q30 15 0 30 M120 0 Q90 15 120 30 M0 120 Q30 105 0 90 M120 120 Q90 105 120 90'/%3E%3C/g%3E%3C/svg%3E"),
+        radial-gradient(ellipse at 50% 20%, rgba(246, 226, 122, 0.22) 0%, rgba(212, 175, 55, 0.08) 38%, transparent 68%),
+        radial-gradient(circle at 12% 35%, rgba(102, 7, 8, 0.85) 0%, transparent 52%),
+        radial-gradient(circle at 88% 65%, rgba(102, 7, 8, 0.85) 0%, transparent 52%),
+        linear-gradient(180deg, #2b0101 0%, #4A0404 35%, #660708 65%, #2b0101 100%);
+      background-size: 120px 120px, cover, cover, cover, cover;
+      background-attachment: fixed;
+    }
+
+    /* Metallic Gold Text Effect (Only for large display headings, NOT 'संग') */
+    .gold-foil-text {
+      background: linear-gradient(180deg, #fff3b0 0%, #f6e27a 32%, #D4AF37 68%, #aa7c11 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.65));
+    }
+
+    /* Ornate Outer Card Frame */
+    .royal-frame {
+      position: relative;
+      border: 3px solid #D4AF37;
+      box-shadow:
+        inset 0 0 0 6px #3a0202,
+        inset 0 0 0 8px rgba(212, 175, 55, 0.8),
+        inset 0 0 36px rgba(0, 0, 0, 0.65),
+        0 24px 60px rgba(0, 0, 0, 0.8);
+      background: linear-gradient(180deg, rgba(74, 4, 4, 0.96) 0%, rgba(43, 1, 1, 0.98) 100%);
+    }
+
+    /* Ivory Parchment Jharokha Arch Card */
+    .jharokha-card {
+      background: linear-gradient(180deg, #fdf6e3 0%, #faf0d2 58%, #f5e6c4 100%);
+      color: #380306;
+      border: 2.5px solid #D4AF37;
+      border-radius: 120px 120px 24px 24px;
+      box-shadow:
+        inset 0 0 0 6px #fdf6e3,
+        inset 0 0 0 7.5px rgba(170, 124, 17, 0.6),
+        0 18px 40px rgba(0, 0, 0, 0.65);
+      position: relative;
+    }
+
+    /* Identical Double-Rimmed 'संग' Medallion */
+    .sang-medallion-wrapper {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin: 0 auto;
+    }
+
+    .sang-sunburst {
+      position: absolute;
+      inset: 0;
+      border-radius: 9999px;
+      background: repeating-conic-gradient(
+        from 0deg,
+        #f6e27a 0deg 8deg,
+        rgba(212, 175, 55, 0.15) 8deg 18deg
+      );
+      animation: slowSpin 18s linear infinite;
+      opacity: 0.9;
+      box-shadow: 0 0 22px rgba(246, 226, 122, 0.45);
+    }
+
+    .sang-core {
+      position: relative;
+      z-index: 2;
+      width: 76px;
+      height: 76px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #660708 0%, #3a0202 100%);
+      border: 2.5px solid #f6e27a;
+      box-shadow:
+        inset 0 0 0 3px #4A0404,
+        inset 0 0 0 4.5px #D4AF37,
+        0 6px 16px rgba(0, 0, 0, 0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .sang-text {
+      font-family: 'Noto Serif Devanagari', 'Yatra One', serif;
+      font-weight: 700;
+      font-size: 1.95rem;
+      line-height: 1;
+      color: #f6e27a;
+      -webkit-text-fill-color: #f6e27a;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.85);
+      transform: translateY(1px);
+      user-select: none;
+    }
+
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* Flickering Diya Flame */
+    .diya-flame {
+      transform-origin: center bottom;
+      animation: flicker 1.6s ease-in-out infinite alternate;
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(1) rotate(-2deg); opacity: 0.95; }
+      50% { transform: scale(1.08, 1.14) rotate(2deg); opacity: 1; }
+      100% { transform: scale(0.96, 1.05) rotate(-1deg); opacity: 0.9; }
+    }
+
+    /* Rolled Parchment Scroll Box */
+    .parchment-scroll {
+      background: linear-gradient(180deg, #fdf6e3 0%, #f5e6c4 50%, #fdf6e3 100%);
+      color: #3a0202;
+      border-top: 10px solid #D4AF37;
+      border-bottom: 10px solid #D4AF37;
+      border-left: 3px solid #aa7c11;
+      border-right: 3px solid #aa7c11;
+      border-radius: 14px;
+      box-shadow:
+        inset 0 0 24px rgba(170, 124, 17, 0.28),
+        0 18px 40px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Subtle Swaying Toran */
+    .toran-sway {
+      transform-origin: top center;
+      animation: gentleSway 5s ease-in-out infinite;
+    }
+
+    @keyframes gentleSway {
+      0%, 100% { transform: rotate(-0.8deg); }
+      50% { transform: rotate(0.8deg); }
+    }
+
+    /* Floating Petals Layer (Non-blocking) */
+    .petals-container {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+      z-index: 40;
+    }
+
+    .petal {
+      position: absolute;
+      top: -24px;
+      width: 12px;
+      height: 16px;
+      border-radius: 60% 0 60% 0;
+      opacity: 0.45;
+      animation: fallPetal linear infinite;
+    }
+
+    @keyframes fallPetal {
+      0% {
+        transform: translateY(-30px) rotate(0deg) translateX(0px);
+        opacity: 0;
+      }
+      10% { opacity: 0.48; }
+      90% { opacity: 0.35; }
+      100% {
+        transform: translateY(105vh) rotate(320deg) translateX(35px);
+        opacity: 0;
+      }
+    }
+
+    /* Pulsing Wedding Date Badge */
+    .vivah-pulse {
+      animation: vivahGlow 2s ease-in-out infinite;
+    }
+
+    @keyframes vivahGlow {
+      0%, 100% { box-shadow: 0 0 10px rgba(246, 226, 122, 0.6), 0 0 20px rgba(102, 7, 8, 0.85); }
+      50% { box-shadow: 0 0 18px rgba(246, 226, 122, 0.95), 0 0 28px rgba(102, 7, 8, 1); }
+    }
+
+    /* Calendar Grid */
+    .calendar-grid {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 0.375rem;
+    }
+
+    @media (min-width: 640px) {
+      .calendar-grid {
+        gap: 0.5rem;
+      }
+    }
+
+    /* Modal Backdrop */
+    .modal-backdrop {
+      background: rgba(20, 0, 0, 0.8);
+      backdrop-filter: blur(4px);
+    }
+  </style>
+</head>
+<body class="velvet-pattern antialiased">
+
+  <!-- Non-blocking Floating Petals Layer -->
+  <div id="petals-container" class="petals-container" aria-hidden="true"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast-box" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-full border-2 border-gold-bright bg-velvet-deep text-gold-bright text-sm font-semibold shadow-2xl transition-all duration-300"></div>
+
+  <!-- Main Invitation Container -->
+  <main class="relative z-10 max-w-5xl mx-auto px-3 sm:px-6 py-6 sm:py-10">
+    <div class="royal-frame rounded-[28px] overflow-hidden">
+
+      <!-- =====================================
+           TOP MARIGOLD & MANGO LEAF TORAN (SVG)
+      ====================================== -->
+      <div class="w-full overflow-hidden toran-sway" aria-hidden="true">
+        <svg viewBox="0 0 1200 110" class="w-full h-auto block" preserveAspectRatio="xMidYMin slice">
+          <defs>
+            <linearGradient id="leafGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#3a7d44" />
+              <stop offset="100%" stop-color="#1b4332" />
+            </linearGradient>
+            <radialGradient id="marigoldOrange" cx="40%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#ffb703" />
+              <stop offset="100%" stop-color="#e85d04" />
+            </radialGradient>
+            <radialGradient id="marigoldYellow" cx="40%" cy="40%" r="60%">
+              <stop offset="0%" stop-color="#fff3b0" />
+              <stop offset="100%" stop-color="#f4a261" />
+            </radialGradient>
+          </defs>
+          <!-- Hanging Rope -->
+          <path d="M0,12 Q150,55 300,12 T600,12 T900,12 T1200,12" fill="none" stroke="#D4AF37" stroke-width="4" />
+          <!-- Swags of Mango Leaves -->
+          <g fill="url(#leafGrad)" stroke="#143624" stroke-width="1">
+            <path d="M40,14 Q55,62 40,80 Q25,62 40,14 Z" />
+            <path d="M120,28 Q135,76 120,94 Q105,76 120,28 Z" />
+            <path d="M200,26 Q215,74 200,92 Q185,74 200,26 Z" />
+            <path d="M360,26 Q375,74 360,92 Q345,74 360,26 Z" />
+            <path d="M440,28 Q455,76 440,94 Q425,76 440,28 Z" />
+            <path d="M520,16 Q535,64 520,82 Q505,64 520,16 Z" />
+            <path d="M680,16 Q695,64 680,82 Q665,64 680,16 Z" />
+            <path d="M760,28 Q775,76 760,94 Q745,76 760,28 Z" />
+            <path d="M840,26 Q855,74 840,92 Q825,74 840,26 Z" />
+            <path d="M1000,26 Q1015,74 1000,92 Q985,74 1000,26 Z" />
+            <path d="M1080,28 Q1095,76 1080,94 Q1065,76 1080,28 Z" />
+            <path d="M1160,14 Q1175,62 1160,80 Q1145,62 1160,14 Z" />
+          </g>
+          <!-- Marigold Garland Balls -->
+          <g>
+            <circle cx="80" cy="24" r="13" fill="url(#marigoldOrange)" />
+            <circle cx="160" cy="34" r="14" fill="url(#marigoldYellow)" />
+            <circle cx="240" cy="24" r="13" fill="url(#marigoldOrange)" />
+            <circle cx="300" cy="14" r="15" fill="url(#marigoldYellow)" />
+            <circle cx="400" cy="32" r="14" fill="url(#marigoldOrange)" />
+            <circle cx="480" cy="24" r="13" fill="url(#marigoldYellow)" />
+            <circle cx="600" cy="14" r="16" fill="url(#marigoldOrange)" />
+            <circle cx="720" cy="24" r="13" fill="url(#marigoldYellow)" />
+            <circle cx="800" cy="32" r="14" fill="url(#marigoldOrange)" />
+            <circle cx="900" cy="14" r="15" fill="url(#marigoldYellow)" />
+            <circle cx="960" cy="24" r="13" fill="url(#marigoldOrange)" />
+            <circle cx="1040" cy="34" r="14" fill="url(#marigoldYellow)" />
+            <circle cx="1120" cy="24" r="13" fill="url(#marigoldOrange)" />
+          </g>
+          <!-- Brass Hanging Bells -->
+          <g fill="#D4AF37" stroke="#f6e27a" stroke-width="1">
+            <line x1="300" y1="29" x2="300" y2="62" stroke="#f6e27a" stroke-width="2" />
+            <path d="M290,62 L310,62 L315,78 L285,78 Z" />
+            <circle cx="300" cy="82" r="4" fill="#f6e27a" />
+            <line x1="600" y1="30" x2="600" y2="68" stroke="#f6e27a" stroke-width="2" />
+            <path d="M588,68 L612,68 L618,86 L582,86 Z" />
+            <circle cx="600" cy="90" r="4.5" fill="#f6e27a" />
+            <line x1="900" y1="29" x2="900" y2="62" stroke="#f6e27a" stroke-width="2" />
+            <path d="M890,62 L910,62 L915,78 L885,78 Z" />
+            <circle cx="900" cy="82" r="4" fill="#f6e27a" />
+          </g>
+        </svg>
+      </div>
+
+      <!-- Inner Content Padding -->
+      <div class="px-4 sm:px-10 pb-10 sm:pb-14 pt-2 sm:pt-4">
+
+        <!-- =====================================
+             SECTION 1: GANESHA, DIYAS & SHLOKAS
+        ====================================== -->
+        <header class="text-center mb-10">
+          <!-- Center Ganesha with Flanking Brass Diyas -->
+          <div class="flex items-center justify-center gap-4 sm:gap-10 mb-4">
+            <!-- Left Brass Diya -->
+            <svg viewBox="0 0 64 64" class="w-10 h-10 sm:w-14 sm:h-14" aria-hidden="true">
+              <ellipse cx="32" cy="46" rx="22" ry="8" fill="#D4AF37" />
+              <path d="M10,46 Q32,62 54,46 L48,40 L16,40 Z" fill="#9b7411" />
+              <path class="diya-flame" d="M32,12 C23,24 23,34 32,40 C41,34 41,24 32,12 Z" fill="#ffb703" />
+              <path class="diya-flame" d="M32,20 C27,27 27,33 32,37 C37,33 37,27 32,20 Z" fill="#fff3b0" />
+            </svg>
+
+            <!-- Ornate Ganesha Inline SVG Emblem -->
+            <div class="w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-gold-bright bg-velvet-deep/80 flex items-center justify-center shadow-[0_0_28px_rgba(246,226,122,0.35)] p-2">
+              <svg viewBox="0 0 120 120" class="w-full h-full" role="img" aria-label="श्री गणेशाय नमः">
+                <defs>
+                  <linearGradient id="ganeshaGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#fff3b0" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#9b7411" />
+                  </linearGradient>
+                </defs>
+                <!-- Halo -->
+                <circle cx="60" cy="60" r="54" fill="none" stroke="url(#ganeshaGold)" stroke-width="2" stroke-dasharray="4 3" />
+                <!-- Crown -->
+                <path d="M44,34 L60,12 L76,34 Z" fill="url(#ganeshaGold)" />
+                <circle cx="60" cy="11" r="4" fill="#f6e27a" />
+                <!-- Ears -->
+                <path d="M38,44 C18,38 14,68 34,74 C38,75 40,66 40,60 Z" fill="url(#ganeshaGold)" opacity="0.92" />
+                <path d="M82,44 C102,38 106,68 86,74 C82,75 80,66 80,60 Z" fill="url(#ganeshaGold)" opacity="0.92" />
+                <!-- Head -->
+                <ellipse cx="60" cy="54" rx="22" ry="20" fill="url(#ganeshaGold)" />
+                <!-- Tilak -->
+                <path d="M56,40 Q60,48 64,40" fill="none" stroke="#660708" stroke-width="2.5" stroke-linecap="round" />
+                <circle cx="60" cy="48" r="2" fill="#660708" />
+                <!-- Eyes -->
+                <circle cx="51" cy="52" r="2.2" fill="#3a0202" />
+                <circle cx="69" cy="52" r="2.2" fill="#3a0202" />
+                <!-- Trunk -->
+                <path d="M54,58 C54,78 46,92 64,96 C72,98 76,90 70,86 C64,82 64,74 66,58 Z" fill="url(#ganeshaGold)" />
+                <!-- Tusk -->
+                <path d="M48,66 L41,72 L46,72 Z" fill="#fdf6e3" />
+                <!-- Lotus Base -->
+                <path d="M30,100 Q45,88 60,102 Q75,88 90,100 Q75,112 60,108 Q45,112 30,100 Z" fill="url(#ganeshaGold)" />
+              </svg>
+            </div>
+
+            <!-- Right Brass Diya -->
+            <svg viewBox="0 0 64 64" class="w-10 h-10 sm:w-14 sm:h-14" aria-hidden="true">
+              <ellipse cx="32" cy="46" rx="22" ry="8" fill="#D4AF37" />
+              <path d="M10,46 Q32,62 54,46 L48,40 L16,40 Z" fill="#9b7411" />
+              <path class="diya-flame" d="M32,12 C23,24 23,34 32,40 C41,34 41,24 32,12 Z" fill="#ffb703" />
+              <path class="diya-flame" d="M32,20 C27,27 27,33 32,37 C37,33 37,27 32,20 Z" fill="#fff3b0" />
+            </svg>
+          </div>
+
+          <h2 class="font-ornate text-2xl sm:text-3xl gold-foil-text tracking-wider mb-3">
+            ॥ श्री गणेशाय नमः ॥
+          </h2>
+
+          <div class="max-w-2xl mx-auto space-y-4 font-shloka text-sm sm:text-base text-gold-bright/95 leading-relaxed">
+            <p>वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br />निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥</p>
+            <p>मंगलम् भगवान विष्णुः मंगलम् गरुड़ध्वजः।<br />मंगलम् पुण्डरीकाक्षः मंगलाय तनो हरिः॥</p>
+          </div>
+
+          <div class="mt-5 inline-block px-6 py-2 rounded-full border border-gold-antique/70 bg-velvet-deep/75">
+            <p class="font-body text-sm sm:text-base text-ivory-light tracking-wide">
+              स्नेह स्वजन, परम पिता परमेश्वर की असीम अनुकम्पा से
+            </p>
+          </div>
+        </header>
+
+        <!-- =====================================
+             SECTION 2: HERO (GROOM FIRST -> 'संग' -> BRIDE)
+        ====================================== -->
+        <section class="text-center mb-12 py-6 border-y border-gold-antique/40">
+          <div class="flex flex-col md:flex-row items-center justify-center gap-5 md:gap-8">
+            <!-- Groom First (वर पक्ष) -->
+            <div class="text-center">
+              <span class="inline-block text-xs sm:text-sm font-semibold tracking-widest uppercase text-gold-bright/90 mb-1">वर पक्ष</span>
+              <h1 class="font-display text-3xl sm:text-5xl gold-foil-text leading-tight">
+                आयुष्मान शंकर झा
+              </h1>
+            </div>
+
+            <!-- 1st 'संग' Medallion (Identical Double-Rimmed) -->
+            <div class="sang-medallion-wrapper" aria-label="संग">
+              <div class="sang-sunburst"></div>
+              <div class="sang-core">
+                <span class="sang-text">संग</span>
+              </div>
+            </div>
+
+            <!-- Bride Second (वधु पक्ष) -->
+            <div class="text-center">
+              <span class="inline-block text-xs sm:text-sm font-semibold tracking-widest uppercase text-gold-bright/90 mb-1">वधु पक्ष</span>
+              <h2 class="font-display text-3xl sm:text-5xl gold-foil-text leading-tight">
+                आयुष्मती नंदिनी झा
+              </h2>
+            </div>
+          </div>
+
+          <p class="mt-6 max-w-2xl mx-auto font-shloka text-base sm:text-lg text-ivory-light/95 leading-relaxed px-2">
+            दाम्पत्य - बंधन के मांगलिक बेला में आप समस्त परिवार उपस्थित होकर नव वर-वधु को आर्शीवाद प्रदान कर हमें अनुगृहित करें।
+          </p>
+        </section>
+
+        <!-- =====================================
+             SECTION 3: JHAROKHA ARCH CARDS (GROOM FIRST -> 'संग' -> BRIDE)
+        ====================================== -->
+        <section class="mb-12">
+          <div class="grid grid-cols-1 md:grid-cols-[1fr_auto_1fr] items-center gap-6 lg:gap-8">
+
+            <!-- 1. GROOM CARD (वर पक्ष) -->
+            <article class="jharokha-card p-6 sm:p-8 text-center">
+              <div class="inline-block px-5 py-1.5 rounded-full bg-velvet-base text-gold-bright font-ornate text-lg sm:text-xl mb-4 shadow-md border border-gold-antique">
+                वर पक्ष
+              </div>
+              <h3 class="font-display text-2xl sm:text-3xl text-velvet-base mb-3">
+                आयुष्मान शंकर झा
+              </h3>
+              <div class="w-24 h-0.5 bg-gold-antique mx-auto mb-4"></div>
+              <div class="space-y-2 text-sm sm:text-base font-body text-velvet-deep leading-relaxed">
+                <p><span class="font-bold text-velvet-rich">सुपुत्र :</span> श्री विजय झा एवं रानी झा</p>
+                <p><span class="font-bold text-velvet-rich">सु पौत्र :</span> स्व० श्री कारी झा एवं कर्पूर देवी</p>
+                <p class="pt-1 font-semibold text-velvet-base">ग्राम- बाथ, मधुबनी, बिहार</p>
+              </div>
+            </article>
+
+            <!-- 2. IDENTICAL 'संग' MEDALLION -->
+            <div class="sang-medallion-wrapper" aria-label="संग">
+              <div class="sang-sunburst"></div>
+              <div class="sang-core">
+                <span class="sang-text">संग</span>
+              </div>
+            </div>
+
+            <!-- 3. BRIDE CARD (वधु पक्ष) -->
+            <article class="jharokha-card p-6 sm:p-8 text-center">
+              <div class="inline-block px-5 py-1.5 rounded-full bg-velvet-base text-gold-bright font-ornate text-lg sm:text-xl mb-4 shadow-md border border-gold-antique">
+                वधु पक्ष
+              </div>
+              <h3 class="font-display text-2xl sm:text-3xl text-velvet-base mb-3">
+                आयुष्मती नंदिनी झा
+              </h3>
+              <div class="w-24 h-0.5 bg-gold-antique mx-auto mb-4"></div>
+              <div class="space-y-2 text-sm sm:text-base font-body text-velvet-deep leading-relaxed">
+                <p><span class="font-bold text-velvet-rich">सुपुत्री :</span> श्री शम्भू झा एवं पूजा झा</p>
+                <p><span class="font-bold text-velvet-rich">सुपौत्री :</span> श्री अमर नाथ झा एवं श्रीमती ललिता देवी</p>
+                <p class="pt-1 font-semibold text-velvet-base">पता : उजान, जिला दरभंगा, बिहार - 847407</p>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- =====================================
+             SECTION 4: मांगलिक कार्यक्रम (EVENTS)
+        ====================================== -->
+        <section class="mb-12 text-center">
+          <div class="inline-flex items-center gap-3 px-6 py-2 rounded-full border-2 border-gold-antique bg-velvet-deep/85 shadow-lg mb-8">
+            <span class="text-gold-bright text-xl" aria-hidden="true">卐</span>
+            <h2 class="font-ornate text-2xl sm:text-3xl gold-foil-text tracking-wide">मांगलिक कार्यक्रम</h2>
+            <span class="text-gold-bright text-xl" aria-hidden="true">卐</span>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-3xl mx-auto">
+            <!-- Event 1: शुभ तिलक (सगुन) -->
+            <div class="rounded-2xl border-2 border-gold-antique bg-ivory-light/95 text-velvet-deep p-6 shadow-xl relative overflow-hidden">
+              <div class="text-3xl mb-2" aria-hidden="true">🪔</div>
+              <h3 class="font-display text-2xl sm:text-3xl text-velvet-base mb-2">शुभ तिलक (सगुन)</h3>
+              <p class="font-body text-base sm:text-lg font-bold text-velvet-rich">दिनांक : 27/01/2027</p>
+              <p class="font-body text-base font-semibold text-velvet-deep mb-4">दिन : बुधवार</p>
+              <button
+                type="button"
+                data-ics="tilak"
+                class="ics-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-velvet-base text-gold-bright border border-gold-antique text-xs sm:text-sm font-semibold hover:bg-velvet-rich transition cursor-pointer shadow"
+              >
+                <span>📅</span> कैलेंडर में जोड़ें (.ics)
+              </button>
+            </div>
+
+            <!-- Event 2: शुभ विवाह -->
+            <div class="rounded-2xl border-2 border-gold-bright bg-velvet-deep/90 text-ivory-light p-6 shadow-xl relative overflow-hidden">
+              <div class="text-3xl mb-2" aria-hidden="true">💍</div>
+              <h3 class="font-display text-2xl sm:text-3xl gold-foil-text mb-2">शुभ विवाह</h3>
+              <p class="font-body text-base sm:text-lg font-bold text-gold-bright">दिनांक : 29/01/2027</p>
+              <p class="font-body text-base font-semibold text-ivory-light/90 mb-4">दिन : शुक्रवार</p>
+              <button
+                type="button"
+                data-ics="vivah"
+                class="ics-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold-antique text-velvet-deep border border-gold-bright text-xs sm:text-sm font-bold hover:bg-gold-bright transition cursor-pointer shadow"
+              >
+                <span>📅</span> कैलेंडर में जोड़ें (.ics)
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- =====================================
+             SECTION 5: LIVE HINDI COUNTDOWN TIMER
+        ====================================== -->
+        <section class="max-w-2xl mx-auto mb-12 rounded-2xl border-2 border-gold-antique/80 bg-velvet-deep/80 px-4 py-6 text-center shadow-2xl">
+          <h3 class="font-ornate text-xl sm:text-2xl text-gold-bright mb-4">
+            शुभ विवाह के लिए शेष समय
+          </h3>
+          <div class="grid grid-cols-4 gap-2 sm:gap-4" id="countdown-grid">
+            <div class="rounded-xl bg-velvet-rich/80 border border-gold-antique/60 py-3 px-1">
+              <div id="cd-days" class="font-display text-2xl sm:text-4xl text-gold-bright">--</div>
+              <div class="text-xs sm:text-sm font-body text-ivory-light/90 mt-1">दिन</div>
+            </div>
+            <div class="rounded-xl bg-velvet-rich/80 border border-gold-antique/60 py-3 px-1">
+              <div id="cd-hours" class="font-display text-2xl sm:text-4xl text-gold-bright">--</div>
+              <div class="text-xs sm:text-sm font-body text-ivory-light/90 mt-1">घंटे</div>
+            </div>
+            <div class="rounded-xl bg-velvet-rich/80 border border-gold-antique/60 py-3 px-1">
+              <div id="cd-minutes" class="font-display text-2xl sm:text-4xl text-gold-bright">--</div>
+              <div class="text-xs sm:text-sm font-body text-ivory-light/90 mt-1">मिनट</div>
+            </div>
+            <div class="rounded-xl bg-velvet-rich/80 border border-gold-antique/60 py-3 px-1">
+              <div id="cd-seconds" class="font-display text-2xl sm:text-4xl text-gold-bright">--</div>
+              <div class="text-xs sm:text-sm font-body text-ivory-light/90 mt-1">सेकंड</div>
+            </div>
+          </div>
+          <p id="cd-message" class="hidden mt-4 font-body text-gold-bright text-base font-semibold">
+            शुभ विवाह का पावन पर्व प्रारंभ हो चुका है!
+          </p>
+        </section>
+
+        <!-- =====================================
+             SECTION 6: FULL JANUARY 2027 CALENDAR
+        ====================================== -->
+        <section id="january-calendar-section" class="max-w-xl mx-auto mb-12 rounded-[26px] p-5 sm:p-8 text-center relative border-[2.5px] border-gold-antique shadow-[inset_0_0_0_6px_#fdf6e3,inset_0_0_0_7.5px_rgba(170,124,17,0.6),0_22px_50px_rgba(0,0,0,0.75)]"
+          style="background: linear-gradient(180deg, #fdf6e3 0%, #faf0d2 58%, #f5e6c4 100%); color: #380306;">
+
+          <div class="flex items-center justify-center gap-3 mb-1">
+            <span class="text-xl sm:text-2xl" aria-hidden="true">🪔</span>
+            <h3 class="font-display text-3xl sm:text-4xl text-velvet-base tracking-wide">जनवरी 2027</h3>
+            <span class="text-xl sm:text-2xl" aria-hidden="true">🪔</span>
+          </div>
+          <p class="font-body text-xs sm:text-sm text-velvet-deep/80 mb-5">
+            ✦ मांगलिक तिथियों का पावन पंचांग ✦
+          </p>
+
+          <!-- Hindi Weekday Headers -->
+          <div class="calendar-grid mb-2 pb-2 border-b-2 border-gold-antique/60 font-body font-bold text-xs sm:text-sm text-velvet-base">
+            <div class="py-1 text-red-800">रवि</div>
+            <div class="py-1">सोम</div>
+            <div class="py-1">मंगल</div>
+            <div class="py-1">बुध</div>
+            <div class="py-1">गुरु</div>
+            <div class="py-1">शुक्र</div>
+            <div class="py-1">शनि</div>
+          </div>
+
+          <!-- Calendar Days Grid (Populated cleanly by JS inside DOMContentLoaded) -->
+          <div id="jan-2027-days" class="calendar-grid font-body text-sm sm:text-base font-semibold text-velvet-deep"></div>
+
+          <!-- Legend -->
+          <div class="mt-6 pt-4 border-t border-gold-antique/50 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-6 text-xs sm:text-sm font-body text-velvet-deep">
+            <button type="button" data-ics="tilak" class="ics-btn inline-flex items-center gap-2 hover:opacity-80 cursor-pointer">
+              <span class="w-4 h-4 rounded-full border border-[#b8860b] shadow-sm inline-block" style="background: linear-gradient(135deg, #f6e27a 0%, #D4AF37 100%);"></span>
+              <span class="font-semibold">27 जनवरी (बुधवार) — शुभ तिलक</span>
+            </button>
+            <button type="button" data-ics="vivah" class="ics-btn inline-flex items-center gap-2 hover:opacity-80 cursor-pointer">
+              <span class="w-4 h-4 rounded-full border border-[#f6e27a] shadow-sm inline-block" style="background: radial-gradient(circle, #660708 0%, #3a0202 100%);"></span>
+              <span class="font-semibold">29 जनवरी (शुक्रवार) — शुभ विवाह</span>
+            </button>
+          </div>
+          <p class="mt-2 text-[11px] font-body text-velvet-deep/65">
+            (कैलेंडर में रिमाइंडर जोड़ने के लिए हाइलाइट की गई तिथियों पर क्लिक करें)
+          </p>
+        </section>
+
+        <!-- =====================================
+             SECTION 7: POETIC VERSES (ROLLED PARCHMENT SCROLL)
+        ====================================== -->
+        <section class="max-w-3xl mx-auto mb-12">
+          <div class="parchment-scroll px-6 sm:px-10 py-7 text-center space-y-5 font-shloka text-base sm:text-lg leading-relaxed">
+            <p class="font-semibold text-velvet-base">
+              हर अक्षर में प्रार्थना, हर पांति में अछि प्यार।<br />
+              स्नेह निहित अधिकार जखन, करब पत्र स्वीकार॥
+            </p>
+            <div class="w-28 h-0.5 bg-gold-antique mx-auto"></div>
+            <p class="font-semibold text-velvet-base">
+              भेज रहा हूँ स्नेह निमंत्रण, प्रियवर तुम्हें बुलाने को,<br />
+              हे मानस के राजहंस, तुम भूल ना जाना आने को।।
+            </p>
+          </div>
+        </section>
+
+        <!-- =====================================
+             SECTION 8: INTERACTIVE BLESSINGS & RSVP BUTTON
+        ====================================== -->
+        <section class="text-center mb-12">
+          <button
+            type="button"
+            id="open-rsvp-btn"
+            class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full font-ornate text-lg sm:text-xl text-velvet-deep border-2 border-gold-bright shadow-[0_10px_30px_rgba(212,175,55,0.45)] hover:scale-105 transition transform cursor-pointer"
+            style="background: linear-gradient(135deg, #fff3b0 0%, #f6e27a 45%, #D4AF37 100%);"
+          >
+            <span>🙏</span> आशीर्वाद एवं RSVP भेजें
+          </button>
+        </section>
+
+        <!-- =====================================
+             SECTION 9: FOOTER (दर्शनाभिलाषी)
+        ====================================== -->
+        <footer class="pt-8 border-t border-gold-antique/50">
+          <div class="flex flex-col items-center justify-center text-center">
+            <div>
+              <p class="font-ornate text-lg text-gold-bright mb-1">दर्शनाभिलाषी:</p>
+              <p class="font-body text-sm sm:text-base text-ivory-light font-semibold">
+                श्री विजय झा एवं समस्त झा परिवार
+              </p>
+              <p class="font-body text-sm sm:text-base text-gold-bright/95 font-semibold mt-1">
+                मो. : 9831264040
+              </p>
+            </div>
+          </div>
+          <p class="text-center text-xs text-ivory-light/60 mt-8">
+            ॥ श्री गणेशाय नमः ॥ &bull; शुभ विवाह 2027
+          </p>
+        </footer>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- =====================================
+       MODAL: BLESSINGS & RSVP GUESTBOOK
+  ====================================== -->
+  <div id="rsvp-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="rsvp-modal-title">
+    <div class="relative w-full max-w-lg rounded-3xl border-2 border-gold-antique bg-ivory-light text-velvet-deep shadow-2xl overflow-hidden max-h-[90vh] flex flex-col">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-velvet-base text-gold-bright flex items-center justify-between border-b border-gold-antique">
+        <h3 id="rsvp-modal-title" class="font-ornate text-xl sm:text-2xl">
+          आशीर्वाद एवं शुभकामनाएँ (RSVP)
+        </h3>
+        <button type="button" id="close-rsvp-btn" class="text-gold-bright hover:text-white text-2xl leading-none cursor-pointer px-2" aria-label="बंद करें">&times;</button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-6 overflow-y-auto space-y-5">
+        <form id="rsvp-form" class="space-y-4">
+          <div>
+            <label for="guest-name" class="block text-sm font-bold text-velvet-base mb-1">आपका शुभ नाम *</label>
+            <input
+              type="text"
+              id="guest-name"
+              required
+              placeholder="उदाहरण: श्री राजेश मिश्रा एवं परिवार"
+              class="w-full px-4 py-2.5 rounded-xl border border-gold-antique bg-white text-velvet-deep focus:outline-none focus:ring-2 focus:ring-velvet-base"
+            />
+          </div>
+          <div>
+            <label for="guest-blessing" class="block text-sm font-bold text-velvet-base mb-1">वर-वधु के लिए आपका आशीर्वाद / संदेश *</label>
+            <textarea
+              id="guest-blessing"
+              rows="3"
+              required
+              placeholder="अपना स्नेहपूर्ण आशीर्वाद लिखें..."
+              class="w-full px-4 py-2.5 rounded-xl border border-gold-antique bg-white text-velvet-deep focus:outline-none focus:ring-2 focus:ring-velvet-base resize-none"
+            ></textarea>
+          </div>
+          <button
+            type="submit"
+            class="w-full py-2.5 rounded-xl bg-velvet-base text-gold-bright font-ornate text-lg border border-gold-antique hover:bg-velvet-rich transition cursor-pointer shadow"
+          >
+            आशीर्वाद भेजें ✨
+          </button>
+        </form>
+
+        <!-- Blessings List -->
+        <div class="pt-4 border-t border-gold-antique/50">
+          <h4 class="font-bold text-velvet-base text-sm mb-3">प्राप्त शुभकामनाएँ:</h4>
+          <ul id="blessings-list" class="space-y-3">
+            <li class="p-3 rounded-xl bg-white/80 border border-gold-antique/40 text-sm">
+              <p class="font-bold text-velvet-rich">श्री झा परिवार</p>
+              <p class="text-velvet-deep/90 mt-0.5">नव दंपत्ति को सुखद, समृद्ध एवं मंगलमय वैवाहिक जीवन की हार्दिक शुभकामनाएँ।</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================
+       JAVASCRIPT (Safe DOMContentLoaded Wrapper)
+  ====================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      'use strict';
+
+      /* -------------------------------------
+       * 1. Toast Notification Helper
+       * ------------------------------------- */
+      function showToast(message) {
+        const toast = document.getElementById('toast-box');
+        if (!toast) return;
+        toast.textContent = message;
+        toast.classList.remove('hidden');
+        window.clearTimeout(toast._timer);
+        toast._timer = window.setTimeout(function () {
+          toast.classList.add('hidden');
+        }, 3200);
+      }
+
+      /* -------------------------------------
+       * 2. Subtle Floating Petals Generator
+       * ------------------------------------- */
+      const petalsContainer = document.getElementById('petals-container');
+      if (petalsContainer) {
+        const colors = ['#f6e27a', '#ffb703', '#e85d04', '#d90429'];
+        for (let i = 0; i < 16; i++) {
+          const petal = document.createElement('div');
+          petal.className = 'petal';
+          petal.style.left = Math.random() * 100 + 'vw';
+          petal.style.backgroundColor = colors[i % colors.length];
+          petal.style.animationDuration = 10 + Math.random() * 12 + 's';
+          petal.style.animationDelay = -Math.random() * 15 + 's';
+          petalsContainer.appendChild(petal);
+        }
+      }
+
+      /* -------------------------------------
+       * 3. Calendar .ics Reminder Download
+       * ------------------------------------- */
+      function downloadICS(eventType) {
+        try {
+          const isTilak = eventType === 'tilak';
+          const title = isTilak
+            ? 'शुभ तिलक (सगुन) - आयुष्मान शंकर झा संग आयुष्मती नंदिनी झा'
+            : 'शुभ विवाह - आयुष्मान शंकर झा संग आयुष्मती नंदिनी झा';
+          const startDate = isTilak ? '20270127' : '20270129';
+          const endDate = isTilak ? '20270128' : '20270130';
+          const description = isTilak
+            ? 'शुभ तिलक (सगुन) - दिनांक: 27/01/2027 (बुधवार)।'
+            : 'शुभ विवाह - दिनांक: 29/01/2027 (शुक्रवार)।';
+
+          const icsContent = [
+            'BEGIN:VCALENDAR',
+            'VERSION:2.0',
+            'PRODID:-//Shubh Vivah//Mithila Invitation//HI',
+            'BEGIN:VEVENT',
+            'UID:' + eventType + '-2027@vivah.local',
+            'DTSTAMP:20261228T120000Z',
+            'DTSTART;VALUE=DATE:' + startDate,
+            'DTEND;VALUE=DATE:' + endDate,
+            'SUMMARY:' + title,
+            'DESCRIPTION:' + description,
+            'END:VEVENT',
+            'END:VCALENDAR'
+          ].join('\r\n');
+
+          const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = isTilak ? 'shubh-tilak-2027.ics' : 'shubh-vivah-2027.ics';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          URL.revokeObjectURL(url);
+
+          showToast(isTilak ? 'शुभ तिलक रिमाइंडर डाउनलोड हो गया!' : 'शुभ विवाह रिमाइंडर डाउनलोड हो गया!');
+        } catch (err) {
+          showToast('कैलेंडर फ़ाइल डाउनलोड नहीं हो सकी।');
+        }
+      }
+
+      /* -------------------------------------
+       * 4. Build Full January 2027 Calendar
+       *    (Jan 1, 2027 = Friday => 5 empty slots)
+       * ------------------------------------- */
+      const calGrid = document.getElementById('jan-2027-days');
+      if (calGrid) {
+        // 5 empty cells for Sun, Mon, Tue, Wed, Thu
+        for (let e = 0; e < 5; e++) {
+          const emptyCell = document.createElement('div');
+          emptyCell.className = 'aspect-square';
+          calGrid.appendChild(emptyCell);
+        }
+
+        for (let day = 1; day <= 31; day++) {
+          const dayOfWeek = (5 + day - 1) % 7; // 0 = Sunday
+
+          if (day === 27) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.title = 'कैलेंडर में जोड़ें: शुभ तिलक (सगुन) - बुधवार';
+            btn.className =
+              'aspect-square flex flex-col items-center justify-center rounded-full border-2 border-[#b8860b] shadow-[0_0_14px_rgba(212,175,55,0.85)] cursor-pointer transition transform hover:scale-105';
+            btn.style.background = 'linear-gradient(135deg, #f6e27a 0%, #D4AF37 100%)';
+            btn.style.color = '#3a0202';
+            btn.innerHTML =
+              '<span class="text-sm sm:text-base font-bold leading-none">27</span>' +
+              '<span class="text-[9px] sm:text-[10px] font-bold leading-tight mt-0.5">तिलक</span>';
+            btn.addEventListener('click', function () {
+              downloadICS('tilak');
+            });
+            calGrid.appendChild(btn);
+          } else if (day === 29) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.title = 'कैलेंडर में जोड़ें: शुभ विवाह - शुक्रवार';
+            btn.className =
+              'aspect-square flex flex-col items-center justify-center rounded-full border-2 border-[#f6e27a] vivah-pulse cursor-pointer transition transform hover:scale-105';
+            btn.style.background = 'radial-gradient(circle, #660708 0%, #3a0202 100%)';
+            btn.style.color = '#f6e27a';
+            btn.innerHTML =
+              '<span class="text-sm sm:text-base font-bold leading-none">29</span>' +
+              '<span class="text-[9px] sm:text-[10px] font-bold leading-tight mt-0.5">विवाह</span>';
+            btn.addEventListener('click', function () {
+              downloadICS('vivah');
+            });
+            calGrid.appendChild(btn);
+          } else {
+            const cell = document.createElement('div');
+            cell.className =
+              'aspect-square flex items-center justify-center rounded-xl bg-white/45' +
+              (dayOfWeek === 0 ? ' text-red-800' : '');
+            cell.textContent = String(day);
+            calGrid.appendChild(cell);
+          }
+        }
+      }
+
+      // Wire up all .ics buttons
+      const icsButtons = document.querySelectorAll('.ics-btn');
+      icsButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const eventType = btn.getAttribute('data-ics');
+          if (eventType) downloadICS(eventType);
+        });
+      });
+
+      /* -------------------------------------
+       * 5. Live Hindi Countdown Timer
+       * ------------------------------------- */
+      const targetDate = new Date('2027-01-29T00:00:00+05:30').getTime();
+      const elDays = document.getElementById('cd-days');
+      const elHours = document.getElementById('cd-hours');
+      const elMinutes = document.getElementById('cd-minutes');
+      const elSeconds = document.getElementById('cd-seconds');
+      const elCdMsg = document.getElementById('cd-message');
+
+      function updateCountdown() {
+        const now = Date.now();
+        const diff = targetDate - now;
+
+        if (!elDays || !elHours || !elMinutes || !elSeconds) return;
+
+        if (isNaN(diff) || diff <= 0) {
+          elDays.textContent = '0';
+          elHours.textContent = '00';
+          elMinutes.textContent = '00';
+          elSeconds.textContent = '00';
+          if (elCdMsg) elCdMsg.classList.remove('hidden');
+          return;
+        }
+
+        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+        elDays.textContent = String(days);
+        elHours.textContent = String(hours).padStart(2, '0');
+        elMinutes.textContent = String(minutes).padStart(2, '0');
+        elSeconds.textContent = String(seconds).padStart(2, '0');
+      }
+
+      updateCountdown();
+      window.setInterval(updateCountdown, 1000);
+
+      /* -------------------------------------
+       * 6. Blessings & RSVP Modal Guestbook
+       * ------------------------------------- */
+      const openBtn = document.getElementById('open-rsvp-btn');
+      const closeBtn = document.getElementById('close-rsvp-btn');
+      const modal = document.getElementById('rsvp-modal');
+      const form = document.getElementById('rsvp-form');
+      const list = document.getElementById('blessings-list');
+
+      function openModal() {
+        if (!modal) return;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+      }
+
+      function closeModal() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+      }
+
+      if (openBtn) openBtn.addEventListener('click', openModal);
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      if (modal) {
+        modal.addEventListener('click', function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+
+      if (form && list) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const nameInput = document.getElementById('guest-name');
+          const msgInput = document.getElementById('guest-blessing');
+          const name = nameInput ? nameInput.value.trim() : '';
+          const msg = msgInput ? msgInput.value.trim() : '';
+
+          if (!name || !msg) return;
+
+          const item = document.createElement('li');
+          item.className = 'p-3 rounded-xl bg-white/95 border border-gold-antique/60 text-sm shadow-sm';
+
+          const nameEl = document.createElement('p');
+          nameEl.className = 'font-bold text-velvet-rich';
+          nameEl.textContent = name;
+
+          const msgEl = document.createElement('p');
+          msgEl.className = 'text-velvet-deep/90 mt-0.5';
+          msgEl.textContent = msg;
+
+          item.appendChild(nameEl);
+          item.appendChild(msgEl);
+          list.insertBefore(item, list.firstChild);
+
+          form.reset();
+          showToast('आपका अमूल्य आशीर्वाद प्राप्त हुआ, धन्यवाद!');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
